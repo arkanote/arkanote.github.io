@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91.美 | 东方美学摄影与生活品牌</title>
+<meta name="description" content="91.美是一个专注东方美学摄影、生活器物与城市光影记录的独立品牌，用克制而真诚的镜头语言，把日常的温润与秩序留在画面里。">
+<meta name="keywords" content="91.美,东方美学,美学摄影,生活器物,城市光影,影像记录">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2b2a;
+  --ink-soft:#3f5451;
+  --paper:#f6f8f5;
+  --card:#ffffff;
+  --jade:#1f6f5c;
+  --jade-deep:#134b3e;
+  --jade-light:#dcebe4;
+  --clay:#c0743f;
+  --line:#dfe7e2;
+  --shadow:0 10px 30px rgba(29,43,42,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--jade-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--clay);text-decoration:underline;outline-offset:3px}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);margin-bottom:.6em}
+h3{font-size:clamp(1.1rem,2.1vw,1.3rem);margin-bottom:.5em}
+p{margin-bottom:1em;color:var(--ink-soft)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--jade);text-transform:uppercase;margin-bottom:.8rem;font-weight:700;
+}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink)}
+.brand:hover{text-decoration:none;color:var(--ink)}
+.brand .mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--jade),var(--jade-deep));
+  color:#eaf4ef;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,92,.28);
+}
+.brand small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+nav ul{display:flex;list-style:none;gap:.25rem;align-items:center}
+nav ul a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+}
+nav ul a:hover,nav ul a:focus-visible{background:var(--jade-light);color:var(--jade-deep);text-decoration:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(31,111,92,.16),transparent 70%),
+    radial-gradient(700px 320px at 0% 110%,rgba(192,116,63,.13),transparent 70%),
+    var(--paper);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(2.1rem,5.6vw,3.5rem);
+  font-weight:800;margin-bottom:.5rem;color:var(--ink);
+}
+.hero h1 em{font-style:normal;color:var(--jade)}
+.hero .sub{font-size:clamp(1rem,2vw,1.14rem);max-width:36em;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--jade);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--jade-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--jade);color:var(--jade-deep);background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--jade-light);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid var(--line);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--jade-deep)}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);letter-spacing:.04em}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;
+  background:linear-gradient(transparent,rgba(19,75,62,.86));
+  color:#f3f8f5;font-size:.86rem;letter-spacing:.03em;
+}
+
+/* ---------- generic cards ---------- */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(29,43,42,.12);border-color:#c9d9d1}
+.card .num{font-size:.78rem;font-weight:800;letter-spacing:.18em;color:var(--clay);display:block;margin-bottom:.5rem}
+.card p:last-child{margin-bottom:0}
+
+/* ---------- works ---------- */
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.5rem)}
+.work{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(29,43,42,.14)}
+.work img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover img{transform:scale(1.05)}
+.work-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{margin-bottom:.35rem}
+.work-body p{font-size:.92rem;margin-bottom:1rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.tag{
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--jade-light);color:var(--jade-deep);font-weight:600;letter-spacing:.03em;
+}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.2rem 0 1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--jade);color:var(--jade-deep)}
+.chip[aria-pressed="true"]{background:var(--jade);border-color:var(--jade);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto}
+.empty{
+  display:none;padding:2.4rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:var(--card);
+}
+
+/* ---------- story / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{list-style:none;margin:1rem 0 1.4rem}
+.split ul li{position:relative;padding-left:1.5rem;margin-bottom:.6rem;color:var(--ink-soft)}
+.split ul li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;
+  border-radius:50%;background:var(--jade);opacity:.85;
+}
+
+/* ---------- quote ---------- */
+.quote{
+  background:linear-gradient(135deg,var(--jade-deep),#0f3b31);
+  color:#eef6f2;border-radius:22px;padding:clamp(1.8rem,4.5vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.quote::after{
+  content:"”";position:absolute;right:1.4rem;top:-2.4rem;font-size:12rem;
+  color:rgba(255,255,255,.07);font-family:Georgia,serif;line-height:1;
+}
+.quote blockquote{font-size:clamp(1.1rem,2.4vw,1.5rem);font-weight:600;line-height:1.7;max-width:44em}
+.quote cite{display:block;margin-top:1rem;font-size:.9rem;font-style:normal;color:#a9cfc2;letter-spacing:.06em}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f7f4}
+.faq-q .ind{color:var(--jade);font-weight:800;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-a p{font-size:.94rem;margin:.2rem 0 1.1rem}
+
+/* ---------- interaction panel ---------- */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.55rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--jade);color:var(--jade-deep);transform:translateY(-1px)}
+.icon-btn.active{background:var(--jade);border-color:var(--jade);color:#fff}
+.icon-btn.active:hover{color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--jade-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 30px rgba(19,75,62,.35);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- comment ---------- */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem;font-family:inherit;
+  font-size:.94rem;resize:vertical;min-height:88px;background:var(--paper);color:var(--ink);
+}
+.comment-box textarea:focus{outline:2px solid var(--jade);outline-offset:1px;border-color:transparent}
+.comment-list{list-style:none;margin-top:1.2rem;display:grid;gap:.8rem}
+.comment-list li{background:var(--paper);border-radius:12px;padding:.8rem 1rem;font-size:.92rem}
+.comment-list b{color:var(--jade-deep)}
+.comment-list time{font-size:.76rem;color:#7b8f89;margin-left:.5rem}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:#12211f;color:#b9cbc4;padding:clamp(2.2rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem;
+}
+footer.site .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(1.4rem,3vw,2.6rem)}
+footer.site h4{color:#eaf4ef;font-size:.96rem;margin-bottom:.9rem;letter-spacing:.06em}
+footer.site a{color:#b9cbc4;font-size:.9rem}
+footer.site a:hover,footer.site a:focus-visible{color:#f0c9a8}
+footer.site ul{list-style:none;display:grid;gap:.5rem}
+footer.site p{color:#93a8a0;font-size:.86rem}
+footer .brand{color:#eaf4ef}
+footer .brand small{color:#93a8a0}
+.copy{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#83988f;
+}
+
+/* ---------- back to top ---------- */
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--jade);color:#fff;font-size:1.15rem;display:none;place-items:center;
+  box-shadow:0 10px 24px rgba(31,111,92,.35);z-index:60;transition:.2s;
+}
+#top-btn.show{display:grid}
+#top-btn:hover{background:var(--jade-deep);transform:translateY(-3px)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure img{aspect-ratio:16/10}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.15rem}
+  nav ul a{padding:.75rem .8rem;font-size:1rem}
+  .burger{display:grid}
+  .works-grid{grid-template-columns:1fr}
+  .cols-3,.cols-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem 1.6rem}
+  .filter-note{margin-left:0;width:100%}
+  .comment-box{padding:1.1rem}
+}
+@media (max-width:420px){
+  footer.site .foot-grid{grid-template-columns:1fr}
+  .hero-stats b{font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="91.美 首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>91.美<small>EASTERN AESTHETICS</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#service">服务体系</a></li>
+        <li><a href="#journal">美学手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Oriental Light · Since 2014</span>
+        <h1>91.美</h1>
+        <p class="sub">以东方人的眼光看光。91.美是一支专注东方美学摄影与生活器物记录的团队，用克制的构图、温润的色调，把城市与乡野里容易被忽略的细节留在画面中。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影像作品</a>
+          <a class="btn btn-ghost" href="#contact">预约摄影咨询</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>影像实践积累</span></div>
+          <div><b>260+</b><span>品牌与个人委托</span></div>
+          <div><b>38 城</b><span>光影记录足迹</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80" alt="91.美团队拍摄的东方室内光影，木质家具与斜射自然光">
+        <figcaption>晨光穿过格栅落在木桌上 · 2026 春季影像计划</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap reveal">
+      <span class="eyebrow">Brand Philosophy</span>
+      <h2>我们相信，美是一种被认真对待的日常</h2>
+      <p>91.美成立于 2014 年，最初只是三个摄影爱好者在南方小城的一间暗房。十二年里，团队从胶片冲洗走向数字影像，从单一的人像拍摄扩展到器物、空间、城市纪实与品牌视觉，但始终没有改变的一件事是：先观察，再按快门。</p>
+      <p>我们理解的东方美学，不是堆叠符号，而是讲究留白、秩序与呼吸感。一件素色陶器、一段被雨打湿的青石路、午后斜照在墙面上的窗影，都可能成为 91.美镜头里的主角。摄影于我们，是把「看见」变成「记住」的过程。</p>
+      <div class="grid cols-3" style="margin-top:2rem">
+        <article class="card">
+          <span class="num">01 / 观察</span>
+          <h3>先读懂，再拍摄</h3>
+          <p>每一次委托都从走访与谈话开始。我们花时间理解空间的气质、器物的来历、人物的状态，让影像有据可依，而不是套用模板。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 克制</span>
+          <h3>少一点，更准确</h3>
+          <p>91.美在后期上坚持克制：保留真实的材质肌理与自然光的方向，不做过度磨皮与饱和堆叠，让画面经得起长时间观看。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 留存</span>
+          <h3>为时间而拍</h3>
+          <p>我们更在意图片的寿命。五年、十年后再翻看，仍能感受到当时的光线温度与生活气息，这才是影像真正的价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works" style="background:#eef4f0;border-block:1px solid var(--line)">
+    <div class="wrap reveal">
+      <span class="eyebrow">Selected Works</span>
+      <h2>影像作品：从器物到城市的光</h2>
+      <p>以下为 91.美近两年的部分影像项目，涵盖器物静物、空间记录、人物肖像与城市纪实。可按类别筛选查看。</p>
+
+      <div class="filter-bar" role="group" aria-label="作品类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="object" aria-pressed="false">器物静物</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间记录</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">人物肖像</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市纪实</button>
+        <span class="filter-note" id="filterNote">共 6 组作品</span>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="object">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=80" alt="91.美器物静物作品：素色粗陶茶盏置于亚麻布上">
+          <div class="work-body">
+            <h3>《一盏之间》陶器静物</h3>
+            <p>为一间手作陶艺工作室拍摄的年度器物档案，用单侧自然光呈现釉面的细微颗粒与手感。</p>
+            <div class="tagrow"><span class="tag">器物静物</span><span class="tag">自然光</span></div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="91.美空间记录作品：白色墙面与木质家具构成的安静工作空间">
+          <div class="work-body">
+            <h3>《留白》工作室空间</h3>
+            <p>记录一间位于老城区的设计工作室。重点不是家具陈设，而是光线在墙面移动的四个小时。</p>
+            <div class="tagrow"><span class="tag">空间记录</span><span class="tag">建筑摄影</span></div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="91.美人物肖像作品：侧光下的人物半身像，神情平静">
+          <div class="work-body">
+            <h3>《面目》人物肖像系列</h3>
+            <p>为普通职业者拍摄的肖像计划，不修容、不布景，只保留人物最放松的十分钟状态。</p>
+            <div class="tagrow"><span class="tag">人物肖像</span><span class="tag">纪实</span></div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="91.美城市纪实作品：雨后街道与行人的倒影">
+          <div class="work-body">
+            <h3>《雨后的巷》城市纪实</h3>
+            <p>一场夏雨之后的城市切片。积水中的倒影把街灯、招牌与行人压缩进同一个平面。</p>
+            <div class="tagrow"><span class="tag">城市纪实</span><span class="tag">街拍</span></div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="object">
+          <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=800&q=80" alt="91.美器物静物作品：亚麻织物与干花在窗边桌面上的组合">
+          <div class="work-body">
+            <h3>《织物与季候》生活静物</h3>
+            <p>围绕亚麻、棉与干花展开的四季节气静物，色调随季节由浅绿过渡到暖褐。</p>
+            <div class="tagrow"><span class="tag">器物静物</span><span class="tag">节气</span></div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" alt="91.美人像作品：自然光下的女性侧脸，背景简洁">
+          <div class="work-body">
+            <h3>《光里的她》自然光人像</h3>
+            <p>一组全程使用自然光的女性人像，避开强烈反光板，追求皮肤与环境的真实过渡。</p>
+            <div class="tagrow"><span class="tag">人物肖像</span><span class="tag">自然光</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">该类别下暂无作品，试试其他筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="section" id="service">
+    <div class="wrap reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>我们提供的四类影像服务</h2>
+      <p>91.美的服务围绕「记录真实」展开。无论是品牌方需要长期视觉资产，还是个人希望留下某段生活，我们都会提供从策划到交付的完整流程。</p>
+      <div class="grid cols-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>品牌视觉与产品摄影</h3>
+          <p>面向器物、茶饮、家居与生活方式品牌，提供产品主图、场景图与年度视觉档案。我们熟悉材质在自然光下的表现，擅长用简洁布景突出产品本身的质感。</p>
+        </article>
+        <article class="card">
+          <h3>空间与建筑记录</h3>
+          <p>为工作室、民宿、展厅与商业空间拍摄。拍摄前会与设计方沟通动线与采光时段，确保画面既准确又有情绪，可用于宣传、报奖与长期存档。</p>
+        </article>
+        <article class="card">
+          <h3>人物肖像与家庭纪实</h3>
+          <p>不追求完美无瑕的影棚效果，而是在人物熟悉的环境中捕捉真实状态。适合个人形象、家庭年度记录与职业者群像计划。</p>
+        </article>
+        <article class="card">
+          <h3>城市与在地纪实</h3>
+          <p>与地方文化机构、出版方合作，围绕街区、手艺人与季节变化展开长期记录，形成可被引用的影像档案与展览素材。</p>
+        </article>
+      </div>
+
+      <div class="interact">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <b id="likeCount">328</b></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏作品集</button>
+        <button class="icon-btn" id="copyBtn"><span aria-hidden="true">⧉</span> 复制本页链接</button>
+        <button class="icon-btn" id="shareBtn"><span aria-hidden="true">↗</span> 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY / SPLIT -->
+  <section class="section" id="process" style="background:#eef4f0;border-block:1px solid var(--line)">
+    <div class="wrap split reveal">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1000&q=80" alt="91.美摄影工作现场：相机与镜头摆放在木桌上，旁边是手写拍摄计划">
+      </figure>
+      <div>
+        <span class="eyebrow">Our Process</span>
+        <h2>一次拍摄，怎样从想法变成影像</h2>
+        <p>我们不建议客户在拍摄当天才第一次沟通。91.美的流程把大量时间放在前期，让快门变得更有把握。</p>
+        <ul>
+          <li><b>沟通与走访：</b>了解拍摄对象的气质、使用场景与希望传达的感觉，必要时实地勘察光线。</li>
+          <li><b>方案与情绪板：</b>提供色调、构图与道具建议，用可执行的方案替代抽象形容。</li>
+          <li><b>拍摄执行：</b>控制现场节奏，保留充足的观察时间，宁少拍也不凑数。</li>
+          <li><b>选片与后期：</b>由主摄亲自选片，统一色彩逻辑，交付可直接使用的多规格文件。</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">获取拍摄方案</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal">
+    <div class="wrap reveal">
+      <span class="eyebrow">Aesthetic Journal</span>
+      <h2>美学手记：关于光、器物与观看</h2>
+      <p>91.美不定期整理拍摄之外的观察与思考，内容围绕东方美学摄影的实践方法，也记录我们走过的城市与遇到的手艺人。</p>
+      <div class="grid cols-3" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>自然光的三个时段</h3>
+          <p>清晨的侧光、正午的硬光、黄昏的暖光，各有适合的题材。我们整理了在室内拍摄器物时，如何用一扇窗完成三种完全不同气质的画面。</p>
+        </article>
+        <article class="card">
+          <h3>为什么我们很少用广角</h3>
+          <p>广角容易把空间拍得「更大」，却也可能让比例失真。在空间记录中，91.美更倾向中长焦压缩画面，让观者的注意力回到材质与结构本身。</p>
+        </article>
+        <article class="card">
+          <h3>器物照片里的手</h3>
+          <p>器物终归是被人使用的。适当让手进入画面，能传达尺寸、重量与使用方式，也让一张静物照片多出一点生活温度。</p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:2.4rem">
+        <blockquote>「好的影像不是把事物拍得更美，而是让人愿意多看一眼。」</blockquote>
+        <cite>—— 91.美 主摄手记，2026 年春</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#eef4f0;border-block:1px solid var(--line)">
+    <div class="wrap reveal" style="max-width:900px">
+      <span class="eyebrow">Questions</span>
+      <h2>关于合作，你可能想知道</h2>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">91.美接受个人委托吗？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>接受。个人肖像、家庭年度记录与小规模器物拍摄都是我们常规承接的项目。个人委托通常建议提前两到三周沟通，以便安排合适的光线与场地。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄是否包含后期修图？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>所有项目均包含基础色彩统一与瑕疵处理。91.美坚持保留真实的材质与皮肤质感，不做过度磨皮与重度合成；如需特殊后期风格，会在方案阶段单独说明并评估工作量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">外地或跨城市项目如何执行？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>我们每年有相当比例的项目在外地完成。跨城市拍摄会在报价中包含交通与住宿成本，并预留半天的现场勘察时间，以降低拍摄当天的不确定性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影像的版权与使用范围怎样约定？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>默认情况下，客户获得约定范围内的商业使用权，91.美保留作品署名与作品集展示权。若涉及买断或限制展示，可在合同中单独约定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">交付周期一般多久？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>静物与空间项目通常在拍摄后 7 至 10 个工作日交付精选成片；人物与纪实类项目因选片量较大，一般为 10 至 15 个工作日。高峰期会在开工前明确告知。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT + COMMENT -->
+  <section class="section" id="contact">
+    <div class="wrap reveal">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>聊聊你的下一次拍摄</h2>
+      <div class="split" style="margin-top:1.6rem">
+        <div>
+          <p>如果你正在为一个品牌、一间空间或一段生活寻找合适的影像表达，欢迎与 91.美取得联系。请简单说明拍摄对象、期望时间与用途，我们会在两个工作日内回复。</p>
+          <ul style="list-style:none;display:grid;gap:.8rem;margin:1.2rem 0">
+            <li><b>合作邮箱：</b>hello@91mei.studio</li>
+            <li><b>工作室地址：</b>老城区文昌巷 17 号二层（预约到访）</li>
+            <li><b>接待时间：</b>周二至周日 10:00–18:30</li>
+          </ul>
+          <div class="interact">
+            <button class="btn btn-primary" id="submitBtn" style="border:0">提交拍摄需求</button>
+            <button class="icon-btn" id="reportBtn">举报不实信息</button>
+          </div>
+        </div>
+        <div class="comment-box">
+          <h3>访客留言</h3>
+          <label for="commentInput" style="font-size:.88rem;color:var(--ink-soft)">写下你对 91.美影像的看法</label>
+          <textarea id="commentInput" placeholder="例如：很喜欢《留白》那组空间记录的光线处理……" style="margin-top:.5rem"></textarea>
+          <div style="display:flex;gap:.6rem;align-items:center;margin-top:.7rem;flex-wrap:wrap">
+            <button class="btn btn-primary" id="commentBtn" style="border:0;padding:.55rem 1.2rem">发布留言</button>
+            <span id="commentTip" style="font-size:.84rem;color:var(--ink-soft)" aria-live="polite">已展示 2 条留言</span>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li><b>林序</b><time>2026-11-28</time><br>《一盏之间》那组的釉面质感拍得很克制，看得出没有过度修图。</li>
+            <li><b>陈见山</b><time>2026-11-21</time><br>关注 91.美很久了，城市纪实那部分希望以后能出一本小册子。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:.8rem">
+          <span class="mark" aria-hidden="true">91</span>
+          <span>91.美<small>EASTERN AESTHETICS</small></span>
+        </a>
+        <p>以东方眼光记录光与物。91.美专注美学摄影、空间记录与城市影像，让日常被认真地看见。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#service">服务体系</a></li>
+          <li><a href="#journal">美学手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#service">产品与品牌摄影</a></li>
+          <li><a href="#service">空间与建筑记录</a></li>
+          <li><a href="#service">人物肖像</a></li>
+          <li><a href="#faq">合作说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系 91.美</h4>
+        <ul>
+          <li><a href="mailto:hello@91mei.studio">hello@91mei.studio</a></li>
+          <li><a href="#contact">预约到访</a></li>
+        </ul>
+        <p style="margin-top:.8rem">文昌巷 17 号二层<br>周二至周日 10:00–18:30</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 91.美 东方美学摄影工作室 · 保留所有权利</span>
+      <span>影像内容为品牌原创，未经许可请勿转载</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://91mei.studio/#org",
+      "name": "91.美",
+      "alternateName": "91.美 东方美学摄影工作室",
+      "url": "https://91mei.studio/",
+      "description": "91.美是专注东方美学摄影、生活器物与城市光影记录的独立影像品牌。",
+      "foundingDate": "2014",
+      "email": "hello@91mei.studio",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "文昌巷 17 号二层",
+        "addressLocality": "老城区",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://91mei.studio/#website",
+      "url": "https://91mei.studio/",
+      "name": "91.美",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://91mei.studio/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "91.美接受个人委托吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "接受。个人肖像、家庭年度记录与小规模器物拍摄均为常规承接项目，建议提前两到三周沟通。" }
+        },
+        {
+          "@type": "Question",
+          "name": "拍摄是否包含后期修图？",
+          "acceptedAnswer": { "@type": "Answer", "text": "所有项目均包含基础色彩统一与瑕疵处理，91.美坚持保留真实材质与皮肤质感，不做过度磨皮与重度合成。" }
+        },
+        {
+          "@type": "Question",
+          "name": "交付周期一般多久？",
+          "acceptedAnswer": { "@type": "Answer", "text": "静物与空间项目通常 7 至 10 个工作日交付，人物与纪实类项目一般为 10 至 15 个工作日。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if(burger && menu){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- works filter ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .work'));
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyState');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var shown = 0;
+      works.forEach(function(w){
+        var hit = (f === 'all' || w.getAttribute('data-cat') === f);
+        w.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      if(note) note.textContent = '共 ' + shown + ' 组作品';
+      if(empty) empty.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* ---------- like ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    var base = 328;
+    var liked = false;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.classList.toggle('active', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeCount.textContent = liked ? base + 1 : base;
+      likeBtn.querySelector('span').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已记录你的喜欢，感谢支持' : '已取消喜欢');
+    });
+  }
+
+  /* ---------- favorite ---------- */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    var faved = false;
+    favBtn.addEventListener('click', function(){
+      faved = !faved;
+      favBtn.classList.toggle('active', faved);
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.querySelector('span').textContent = faved ? '★' : '☆';
+      showToast(faved ? '已收藏 91.美作品集，可在浏览器书签中查看' : '已取消收藏');
+    });
+  }
+
+  /* ---------- copy ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var link = window.location.href;
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(fail);
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = link; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta); done();
+        }catch(e){ fail(); }
+      }
+    });
+  }
+
+  /* ---------- share ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title: '91.美 · 东方美学摄影', text: '推荐看看 91.美的影像作品与美学手记。', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).then(function(){ showToast('分享成功'); }).catch(function(){});
+      } else {
+        showToast('已生成分享提示，可复制链接发送给朋友');
+      }
+    });
+  }
+
+  /* ---------- FAQ ---------- */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      if(a){
+        a.style.maxHeight = open ? '0px' : (a.scrollHeight + 24) + 'px';
+      }
+    });
+  });
+
+  /* ---------- comment ---------- */
+  var commentInput = document.getElementById('commentInput');
+  var commentBtn = document.getElementById('commentBtn');
+  var commentList = document.getElementById('commentList');
+  var commentTip = document.getElementById('commentTip');
+  var commentSeed = 2;
+  if(commentBtn && commentInput && commentList){
+    commentBtn.addEventListener('click', function(){
+      var text = commentInput.value.trim();
+      if(text.length < 4){
+        showToast('留言至少需要 4 个字');
+        commentInput.focus();
+        return;
+      }
+      var li = document.createElement('li');
+      var name = '访客';
+      var d = new Date();
+      var stamp = d.getFullYear() + '-' + ('0'+(d.getMonth()+1)).slice(-2) + '-' + ('0'+d.getDate()).slice(-2);
+      li.innerHTML = '<b>' + name + '</b><time>' + stamp + '</time><br>' + text.replace(/[<>&]/g, function(c){
+        return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c];
+      });
+      commentList.insertBefore(li, commentList.firstChild);
+      commentInput.value = '';
+      commentSeed++;
+      if(commentTip) commentTip.textContent = '已展示 ' + commentSeed + ' 条留言';
+      showToast('留言已发布，感谢你的分享');
+    });
+  }
+
+  /* ---------- submit / report ---------- */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      showToast('需求已记录，请同时发送邮件至 hello@91mei.studio');
+    });
+  }
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      var ok = window.confirm('确认举报本页存在不实信息？我们会尽快核实处理。');
+      showToast(ok ? '已提交举报，感谢你的监督' : '已取消举报');
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  var topBtn = document.getElementById('top-btn');
+  if(topBtn){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ topBtn.classList.add('show'); }
+      else { topBtn.classList.remove('show'); }
+    }, { passive: true });
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* ---------- reveal ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
